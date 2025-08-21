@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#E7CEB2"
+    android:textColor="@color/black">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textStyle="bold"
+            android:text="Оказание первой помощи"
+            android:textSize="20sp"
+            android:paddingTop="70dp"
+            android:paddingBottom="16dp"
+            android:textColor="@color/black"/>
+
+        <TextView
+            android:id="@+id/questionText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Вопрос будет здесь"
+            android:textSize="22sp"
+            android:paddingBottom="16dp"
+            android:textColor="@color/black"
+            android:paddingLeft="35dp"/>
+
+        <RadioGroup
+            android:id="@+id/answersGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:paddingLeft="20dp">
+
+            <RadioButton
+                android:textSize="20sp"
+                android:textColor="@color/black"
+                android:id="@+id/answer1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ответ 1"/>
+
+            <RadioButton
+                android:textSize="20sp"
+                android:textColor="@color/black"
+                android:id="@+id/answer2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ответ 2"/>
+
+            <RadioButton
+                android:textSize="20sp"
+                android:textColor="@color/black"
+                android:id="@+id/answer3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ответ 3"/>
+
+            <RadioButton
+                android:textSize="20sp"
+                android:textColor="@color/black"
+                android:id="@+id/answer4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ответ 4"/>
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/nextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Далее"
+            android:paddingVertical="5dp"
+            android:paddingHorizontal="80dp"
+            android:textSize="20dp"
+            android:textColor="@color/black"
+            android:layout_gravity="center"
+            android:layout_marginTop="24dp"/>
+
+        <TextView
+            android:paddingLeft="20dp"
+            android:id="@+id/resultText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="20sp"
+            android:paddingTop="16dp"
+            android:textColor="@color/black"/>
+    </LinearLayout>
+</ScrollView>
